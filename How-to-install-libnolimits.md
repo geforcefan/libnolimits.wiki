@@ -1,1 +1,1 @@
-This article will help you installing ``libnolimits``. Before you start installing ``libnolimits``, you need to [https://github.com/geforcefan/libnolimits/wiki/How-to-install-all-required-tools-and-libraries](install all requirements).
+This article will help you installing ``libnolimits``. Before you start installing ``libnolimits``, you need to [install all requirements](https://github.com/geforcefan/libnolimits/wiki/How-to-install-all-required-tools-and-libraries).
