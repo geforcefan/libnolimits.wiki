@@ -15,4 +15,5 @@ $ make
 $ make install
 ```
 
-Thats it. Now you can link your application with ``libnolimits`` by using the linker flag ``-lnolimits``.
+Thats it. Now you can link your application with ``libnolimits`` by using the linker flag 
+``-lnolimits``.
