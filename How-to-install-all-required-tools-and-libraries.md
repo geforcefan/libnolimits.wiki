@@ -5,7 +5,9 @@ This article will help you installing the required tools and libraries to build 
 The easiest way to install the requirements is, to use a package manager like [brew](https://brew.sh/).
 If you don´t have ``brew`` installed on your machine, just run this command at a terminal prompt:
 
-```$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
+```
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 You can now easily install the required tools ``cmake`` and ``pkg-config`` by executing 
 
