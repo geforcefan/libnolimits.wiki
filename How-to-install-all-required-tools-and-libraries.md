@@ -65,8 +65,8 @@ Now download this `libnolimits, zlib sources and glm sources and unpack them to 
 You need to unpack the archives inner files to ``C:\build-libnolimits``, so we end up with:
 
 ```
-C:\build-libnolimits\libnolimits
-C:\build-libnolimits\zlib
+C:\build-libnolimits\libnolimits-master
+C:\build-libnolimits\zlib-1.2.11
 C:\build-libnolimits\glm
 ```
 
