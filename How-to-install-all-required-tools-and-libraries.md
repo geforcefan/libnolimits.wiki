@@ -55,20 +55,17 @@ mkdir C:\build-libnolimits
 mkdir C:\build-libnolimits\usr\local
 set PKG_CONFIG_PATH=C:\build-libnolimits\usr\local\share\pkgconfig;C:\build-libnolimits\usr\local\lib\pkgconfig;
 ```
+## Required libraries
 
-Now download this `libnolimits, zlib sources and glm sources and unpack them to out fresh created Directory ``C:\build-libnolimits``:
+Now download the zlib and glm sources and unpack them into our freshly created directory ``C:\build-libnolimits``:
 
 - http://zlib.net/zlib-1.2.11.tar.gz
 - https://github.com/g-truc/glm/releases/download/0.9.8.3/glm-0.9.8.3.zip
-- https://github.com/geforcefan/libnolimits/archive/master.zip
 
 You need to unpack the archives inner files to ``C:\build-libnolimits``, so we end up with:
 
 ```
-C:\build-libnolimits\libnolimits-master
 C:\build-libnolimits\zlib-1.2.11
 C:\build-libnolimits\glm
 ```
-
-## Required libraries
 
