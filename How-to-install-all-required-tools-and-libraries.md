@@ -32,7 +32,7 @@ $ make
 $ make install
 ```
 
-# Windows (x64)
+# Windows
 ## Required tools
 You can easily use the ``cmake`` installer:
 
@@ -70,13 +70,43 @@ C:\build-libnolimits\glm
 ```
 
 ### Visual Studio
+You need to open the ``Native Tools Command Prompt for VS 2017`` instead of ``cmd.exe``.
 
+```
+set PKG_CONFIG_PATH=C:\build-libnolimits\usr\local\share\pkgconfig;C:\build-libnolimits\usr\local\lib\pkgconfig;
+```
+
+#### zlib
+```
+cd C:\build-libnolimits\zlib-1.2.11
+cmake -G "Visual Studio 15 Win64" -DCMAKE_INSTALL_PREFIX="C:\build-libnolimits\usr\local"
+cmake --build . --config Release
+Msbuild.exe INSTALL.vcxproj /p:Configuration=Release
+ren C:\build-libnolimits\usr\local\lib\zlib.lib z.lib 
+```
+
+#### glm
+```
+cd C:\build-libnolimits\glm
+cmake -G "Visual Studio 15 Win64" -DCMAKE_INSTALL_PREFIX="C:\build-libnolimits\usr\local"
+cmake --build . --config Release
+Msbuild.exe INSTALL.vcxproj /p:Configuration=Release
+```
 
 ### MinGW / MSYS
+#### zlib
 ```
 cd C:\build-libnolimits\zlib-1.2.11
 cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX="C:\build-libnolimits\usr\local"
 make
 make install
 ren C:\build-libnolimits\usr\local\lib\libzlib.dll.a libz.a
+```
+
+#### glm
+```
+cd C:\build-libnolimits\glm
+cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX="C:\build-libnolimits\usr\local"
+make
+make install
 ```
