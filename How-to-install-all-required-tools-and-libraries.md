@@ -69,3 +69,14 @@ C:\build-libnolimits\zlib-1.2.11
 C:\build-libnolimits\glm
 ```
 
+### Visual Studio
+
+
+### MinGW / MSYS
+```
+cd C:\build-libnolimits\zlib-1.2.11
+cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX="C:\build-libnolimits\usr\local"
+make
+make install
+ren C:\build-libnolimits\usr\local\lib\libzlib.dll.a libz.a
+```
