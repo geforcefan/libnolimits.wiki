@@ -53,7 +53,6 @@ Open ``cmd.exe`` and execute
 ```
 mkdir C:\build-libnolimits
 mkdir C:\build-libnolimits\usr\local
-set PKG_CONFIG_PATH=C:\build-libnolimits\usr\local\share\pkgconfig;C:\build-libnolimits\usr\local\lib\pkgconfig;
 ```
 ## Required libraries
 
@@ -71,10 +70,6 @@ C:\build-libnolimits\glm
 
 ### Visual Studio
 You need to open the ``Native Tools Command Prompt for VS 2017`` instead of ``cmd.exe``.
-
-```
-set PKG_CONFIG_PATH=C:\build-libnolimits\usr\local\share\pkgconfig;C:\build-libnolimits\usr\local\lib\pkgconfig;
-```
 
 #### zlib
 ```
