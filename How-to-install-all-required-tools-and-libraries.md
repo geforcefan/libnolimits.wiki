@@ -32,6 +32,33 @@ $ make
 $ make install
 ```
 
+# Linux (Debian)
+## Required tools
+
+We can use ``APT`` to install majority of the packages we need. You can install ``cmake`` and ``pkg-config`` with ``apt-get``:
+
+```
+apt-get install cmake
+apt-get install pkg-config
+``` 
+## Required libraries
+Zlib can also installed by using ``apt-get`` by executing
+
+```
+apt-get install zlib1g-dev
+```
+
+Installing GLM library is little different:
+
+```
+$ wget https://github.com/g-truc/glm/archive/0.9.8.3.tar.gz
+$ tar zxvf 0.9.8.3.tar.gz
+$ cd glm-0.9.8.3
+$ cmake .
+$ make
+$ make install
+```
+
 # Windows
 ## Required tools
 You can easily use the ``cmake`` installer:
