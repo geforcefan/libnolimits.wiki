@@ -1,8 +1,8 @@
 This article will help you installing ``libnolimits``. Before you start installing ``libnolimits``, you need to [install all requirements](https://github.com/geforcefan/libnolimits/wiki/How-to-install-all-required-tools-and-libraries).
 
-# macOS
+# macOS / Linux (Debian)
 
-On macOS the installation of this library is fairly simple, if you followed the article how to install all required tools and libraries.
+On macOS / Linux (Debian) the installation of this library is fairly simple, if you followed the article how to install all required tools and libraries.
 
 You just need to follow this steps:
 
